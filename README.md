@@ -26,7 +26,7 @@ A desktop application built with Python and Tkinter that allows you to create Sp
 
 
 ```bash
-git clone https://github.com/your-username/spotify-art-generator.git
+git clone https://github.com/Sorf15/spotifty-share-record-generator
 cd spotify-art-generator
 pip install -r requirements.txt
 
